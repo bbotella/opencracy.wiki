@@ -6,6 +6,7 @@ Welcome to the opencracy wiki!
 - [http://civio.es/](Civio)
 - [http://blog.probp.org/](Pro Bono Publico)
 
+***
 
 #### Starred Projects
 
@@ -25,3 +26,4 @@ Welcome to the opencracy wiki!
 
 - [https://opennews.org/](Open News)
 
+***
