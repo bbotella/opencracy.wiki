@@ -2,9 +2,9 @@ Welcome to the opencracy wiki!
 
 #### References
 
-[https://okfn.org/](Open Knowledge Foundation)
-[http://civio.es/](Civio)
-[http://blog.probp.org/](Pro Bono Publico)
+- [https://okfn.org/](Open Knowledge Foundation)
+- [http://civio.es/](Civio)
+- [http://blog.probp.org/](Pro Bono Publico)
 
 
 #### Starred Projects
