@@ -1,15 +1,15 @@
 Welcome to the opencracy wiki!
 
-# References
+##### References
 
 [https://okfn.org/](Open Knowledge Foundation)
 [http://civio.es/](Civio)
 [http://blog.probp.org/](Pro Bono Publico)
 
 
-# Starred Projects
+##### Starred Projects
 
-### Civio
+###### Civio
 
 - [http://www.dondevanmisimpuestos.es/](Donde van mis impuestos)
 - [http://elboenuestrodecadadia.com/](El BOE nuestro de cada dia)
@@ -19,9 +19,9 @@ Welcome to the opencracy wiki!
 - [http://medicamentalia.org/](Medicamentalia)
 - [http://onodo.org/](Onodo)
 
-### OKFN (Open Knowledge Foundation)
+###### OKFN (Open Knowledge Foundation)
 
-### Mozilla 
+###### Mozilla 
 
 - [https://opennews.org/](Open News)
 
